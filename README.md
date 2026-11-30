@@ -31,7 +31,10 @@ python3 main.py   # writes /output/entry.png
 ```
 
 `main.py` copies the shipped `entry.png` to `/output/entry.png`. It uses no
-network and is fully deterministic: every run writes identical bytes.
+network and is fully deterministic: every run writes identical bytes
+(verified 30 November 2026 — two runs, sha256
+`67fe33f7cc5741211922932db484ed6e56762cab8ab99f8b12df7b6cd8565c44` both times,
+161,996 bytes).
 
 ## How the image was made
 
